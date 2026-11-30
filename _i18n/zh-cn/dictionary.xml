@@ -692,4 +692,11 @@
   <block id="ae836161166cd65fe60409dc6cb172a7" category="paragraph">通过 Google Cloud NetApp Volumes 系统的右侧面板，您可以查看其卷，并从 NetApp Console 进入系统。</block>
   <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">2026年11月26日</block>
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*支持保护 Azure China North 3 区域中托管的卷*：您现在可以将 ONTAP 卷备份到 Azure China North 3 区域（21Vianet）中的 Azure Blob 存储。此支持适用于 Cloud Volumes ONTAP 和本地 ONTAP 系统。商业 Azure 和 Azure Government 区域保持不变。</block>
+  <block id="07c9285469e0d412a015459c6b074028" category="paragraph">这些改进支持创建卷。</block>
+  <block id="db06a32f142ac68946cbfe43e40ea5c6" category="section-title">在 Flex Unified 存储池上创建卷</block>
+  <block id="60bd5f76d18d8f119896e7df8d58aaa0" category="paragraph">您可以从 Volumes Explorer 在 Ready Flex Unified ONTAP 存储池中创建卷。这使您无需使用 ONTAP CLI 或 REST API 即可设置存储。</block>
+  <block id="bbed5b5f279448ff3707f24b0ddb68ca" category="paragraph">选择文件访问或块访问。如果为存储池启用了大容量卷，则块访问不可用。</block>
+  <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">即使在您离开页面后，卷创建仍在继续。如果创建失败，该失败将显示在 Tracker 中。</block>
+  <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
+  <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">2026年11月27日</block>
 </blocks>
