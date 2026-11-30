@@ -134,16 +134,6 @@
   <block id="c85cd7cc7711f70f8bc51d35495063e2" category="section-title">Oracle Database 工作负载增强</block>
   <block id="76665439cf119912213e2021a654bd03" category="inline-link">了解如何使用 NetApp Backup and Recovery 保护 Oracle 数据库工作负载</block>
   <block id="883ef32320e466646eafa77fe6544695" category="paragraph">要了解有关保护 Oracle Database 工作负载的详细信息，请参阅<block ref="ceba14b704f10c1caedce91a9e3962ca" category="inline-link-rx"></block>。</block>
-  <block id="e10cb273323f88df11fadb5507d738a0" category="doc">改进的 SnapMirror Snapshot 管理</block>
-  <block id="f0503ae9f824deb7b1d7d923eccde6cf" category="paragraph">现在，您可以使用最新的快照触发故障转移，这是不拍摄新快照时的首选方法。</block>
-  <block id="904ad73a93f80a63956690821d3e7583" category="paragraph">选择特定的快照基线时，默认情况下，SnapMirror 传输快照是隐藏的。这是因为它们可能在故障转移过程中被删除，导致由于"未找到公共快照"错误而无法在故障转移后重新保护工作负载。您仍然可以使用这些快照，但必须完成额外的确认提示以确认风险。</block>
-  <block id="2652fb9c2d661c6e545a590071ac6a1f" category="inline-link-macro">故障转移到远程站点</block>
-  <block id="b55121c9a6dfee22377b715103e30d54" category="paragraph">有关详细信息，请参见 <block ref="0659d04a54310aa1f4f7b2818a7e8b7d" category="inline-link-macro-rx"></block>。</block>
-  <block id="e2725f83c9b13c105b305f08c1ae5aa3" category="section-title">其他改进</block>
-  <block id="c228cd16d1f14f9ba8606b879f59e931" category="list-text">为提高测试故障转移工作流的弹性，进行了一些小的改进。</block>
-  <block id="afb89ab075bef1d8e9fa1a1124a73a26" category="list-text">已更正添加脚本时的验证错误。</block>
-  <block id="91b0db938f6511dad8ea423304795a3a" category="section-title">2026年8月31日</block>
-  <block id="ba08a463d06739f442d7b83ca5021909" category="section-title">2026年9月1日</block>
   <block id="9775ec01b640ec37d790fc80fcd304fa" category="doc">Azure Secret 和 Top Secret 区域中的 Cloud Volumes ONTAP 支持（私有预览）</block>
   <block id="71220dfc0ef52806d7063323e20a8d01" category="paragraph">Cloud Volumes ONTAP 现在支持在私有预览中的 Azure Government Secret 和 Top Secret 区域中进行部署。此功能将 Cloud Volumes ONTAP 扩展到 Microsoft 的分类 Azure 环境，使政府和国防客户能够使用 ONTAP 进行数据管理、保护和灾难恢复，以支持国家安全工作负载。请联系您的 NetApp 客户团队以参与其中。</block>
   <block id="9a4d5529d16b869118217275b6da762d" category="paragraph">有关信息，请参阅 Azure 文档：</block>
@@ -163,10 +153,6 @@
   <block id="921187f214ef75f0b99f59d69af64c46" category="paragraph">*每日备份数据传输报告*：NetApp Backup and Recovery for Volumes 现在在"报告"选项卡下提供每日备份数据传输报告，让您可以查看整个环境中的每日备份和复制数据传输活动。您可以生成完整帐户或选定存储系统的报告，按日期范围和保护类型进行筛选，并以 CSV 格式下载结果。</block>
   <block id="8efecd04b299fc5bba0c5bb50d5d5be9" category="inline-link">了解使用 NetApp Backup and Recovery 的 ONTAP 卷保护</block>
   <block id="6ca40fed8a7133003ac7b662160a7e13" category="paragraph">要了解有关保护 ONTAP Volumes 工作负载的详细信息，请参阅<block ref="2a59f28eae334d4c500755e30c1cf84e" category="inline-link-rx"></block>。</block>
-  <block id="432e57b4ac6417575095631e36c4ad84" category="doc">支持 StorageGRID 12.1</block>
-  <block id="b6d09872582b8745a9b3f149504d2383" category="paragraph">您现在可以通过 NetApp Console 管理您的 StorageGRID 12.1 系统。</block>
-  <block id="fe21ed67c3641d5e2e10ba99109b6611" category="inline-link">了解如何使用 NetApp Console 中的高级视图管理 StorageGRID</block>
-  <block id="4df6d59ec4dc722c05f0d3acec14b56c" category="paragraph"><block ref="e0100fd3222c3d2603aecd8b497b4e0b" category="inline-link-rx"></block>。</block>
   <block id="bc084b415a20851b8e676913db93fcd2" category="doc">Kubernetes 支持现已在 NetApp Disaster Recovery 中正式发布 (GA)</block>
   <block id="9324db17e670e1369640c556f71a1423" category="paragraph">NetApp Disaster Recovery 中对基于 Kubernetes 的工作负载的支持现已正式商用 (GA)。通过对基于 Kubernetes 的工作负载的支持，您可以保护在 Kubernetes 集群上运行的应用程序，包括 OpenShift Virtualization 环境。Disaster Recovery 支持 Trident Protect 当前支持的任何 Kubernetes 版本，从而确保为容器化应用程序提供无缝集成和强大的灾难恢复能力。</block>
   <block id="082f6fbdb4843c5f374a215502f493b9" category="inline-link-macro">NetApp Disaster Recovery 的 Kubernetes 要求</block>
@@ -639,7 +625,6 @@
   <block id="335272593837dc282e2df95a4a0177c6" category="list-text">*改进的选择表*：选择表一次显示更多行和列。还原屏幕使用精细的间距和面包屑，因此您可以查看自己在工作流中的位置。</block>
   <block id="f0e5c0e1059e3a13f23bf2b09cc506f2" category="list-text">*分步导航*：*下一步*和*继续*按钮功能已得到改进，因此您不会不小心跳到下一个主要步骤。*上一步*按钮将返回到您完成的最后一个屏幕，并保留您之前的选择，因此您无需重新启动该步骤。</block>
   <block id="e32f3db58cd6a52e42519a253337192b" category="list-text">*选择源卷时的更多详细信息*：卷列表现在显示卷类型、卷样式、SnapLock 类型、现有保护和保护运行状况。现有保护列更宽，因此您可以看到所有保护指标（快照、复制和备份）。</block>
-  <block id="da6b444d508815a1ee28ad87ca1663f9" category="list-text">*支持保护 Azure 中国区域中托管的卷*：您现在可以将 ONTAP 卷备份到 Azure 中国（世纪互联）中的 Azure Blob 存储。此支持适用于 Cloud Volumes ONTAP 和本地 ONTAP 系统。商业 Azure 和 Azure 政府区域保持不变。</block>
   <block id="915ff3f4971afffdc671ac4bb1e52630" category="section-title">2026年11月23日</block>
   <block id="5a910ff91567ebb4e0ae85635837c5a8" category="doc">支持 Azure 中的丹麦东部和印度中南部地区</block>
   <block id="b9433802e6e744b5cc84b87da127cf0e" category="paragraph">您现在可以在 Azure 的丹麦东部（denmarkeast）和印度中南部（indiasouthcentral）区域部署 Cloud Volumes ONTAP 9.12.1 GA 及更高版本。支持以下部署类型：</block>
@@ -706,4 +691,5 @@
   <block id="31e995fabcf8533b601702a3403d2a1c" category="section-title">从右侧面板管理系统</block>
   <block id="ae836161166cd65fe60409dc6cb172a7" category="paragraph">通过 Google Cloud NetApp Volumes 系统的右侧面板，您可以查看其卷，并从 NetApp Console 进入系统。</block>
   <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">2026年11月26日</block>
+  <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*支持保护 Azure China North 3 区域中托管的卷*：您现在可以将 ONTAP 卷备份到 Azure China North 3 区域（21Vianet）中的 Azure Blob 存储。此支持适用于 Cloud Volumes ONTAP 和本地 ONTAP 系统。商业 Azure 和 Azure Government 区域保持不变。</block>
 </blocks>
