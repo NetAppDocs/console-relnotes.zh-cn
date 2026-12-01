@@ -713,4 +713,10 @@
   <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">在本版本中，NetApp Backup and Recovery 为 Kubernetes 工作负载引入了以下增强功能：</block>
   <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*对 air-gapped 资源的 GA 支持*：如果在 NetApp Console 本地部署中运行 NetApp Backup and Recovery，则可以发现、保护和恢复 air-gapped Kubernetes 资源。此功能不再处于预览状态，现已在此版本中正式可用。</block>
   <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">2026 年 12 月 01 日</block>
+  <block id="eee7a138fe486c746b8a9421d0174abe" category="doc">NetApp Console 本地支持</block>
+  <block id="adf610fb78d8199f9d7378a45430b055" category="paragraph">NetApp Disaster Recovery 现在受 NetApp Console local 支持。NetApp Console local 运行在您自己的基础架构中，因此您的团队可以控制部署、连接和日常操作。</block>
+  <block id="a08e1772db6b0ffd119a11de453463ad" category="paragraph">使用本地 NetApp Console，您可以运行本地到本地的灾难恢复，而无需部署 Console 代理。</block>
+  <block id="1576c230e975b1cc84b8464d8c0285f2" category="inline-link-macro">本地安装 NetApp Console</block>
+  <block id="8046030f8008aef6c34bd885054082ba" category="inline-link-macro">了解灾难恢复</block>
+  <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">要开始使用本地 NetApp Console，请参见<block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>。有关特定于灾难恢复的要求，请参见<block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>。</block>
 </blocks>
