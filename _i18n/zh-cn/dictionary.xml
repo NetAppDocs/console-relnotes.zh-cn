@@ -719,4 +719,6 @@
   <block id="1576c230e975b1cc84b8464d8c0285f2" category="inline-link-macro">本地安装 NetApp Console</block>
   <block id="8046030f8008aef6c34bd885054082ba" category="inline-link-macro">了解灾难恢复</block>
   <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">要开始使用本地 NetApp Console，请参见<block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>。有关特定于灾难恢复的要求，请参见<block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>。</block>
+  <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">正式发布（GA）中支持的 Oracle Database 工作负载</block>
+  <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Database 工作负载支持不再处于预览状态，现在在 NetApp Backup and Recovery 中正式可用（GA）。</block>
 </blocks>
