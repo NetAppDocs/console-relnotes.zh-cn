@@ -192,7 +192,6 @@
   <block id="c1c74cf0737facb2879b7e9d70e13707" category="cell">转到 <block ref="f887ca45067fd52c2ee2854f67f70a25" category="inline-link-rx"></block>。</block>
   <block id="1e464951e7ffdbf5ba8f20ee5038f44f" category="section-title">2026年9月17日</block>
   <block id="9bb8a5cf038a4165b497e11d9718970b" category="cell">5.6.2（2026 年 8 月 31 日）</block>
-  <block id="947172fbf1812b374d2eb98557cca1c0" category="paragraph">虚拟机功能将于 2026 年 10 月在 Digital Advisor 中弃用。</block>
   <block id="b97fde06b7b518f77d6af8b950fd42b8" category="doc">在私有模式部署中支持基于容量的许可证</block>
   <block id="e7407e69cea5642ae9e0cd7198fe3213" category="paragraph">您现在可以在 AWS、Azure 和 Google Cloud 中以私有模式部署具有基于容量许可证的 Cloud Volumes ONTAP 系统。</block>
   <block id="5ac8ab42faf3d93a6c3b6ad39ea1d0cf" category="paragraph">NetApp 仅支持私有模式下基于容量的许可的 Essentials 软件包。从 NetApp 购买基于容量的自带许可证 (BYOL) Essentials 软件包，并在部署期间将其分配给您的系统。前 500 GiB 的已消耗容量不计入您的许可费用。随着工作负载需求的增长，您可以购买额外的套餐。</block>
@@ -721,4 +720,28 @@
   <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">要开始使用本地 NetApp Console，请参见<block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>。有关特定于灾难恢复的要求，请参见<block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>。</block>
   <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">正式发布（GA）中支持的 Oracle Database 工作负载</block>
   <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Database 工作负载支持不再处于预览状态，现在在 NetApp Backup and Recovery 中正式可用（GA）。</block>
+  <block id="a9774b702d96b0f62f2adc957df15d01" category="paragraph">虚拟机功能将于 2027 年 1 月在 Digital Advisor 中弃用。</block>
+  <block id="04556c74f7c9223762decef63608883b" category="paragraph">Workload Factory 现在对架构完善的仪表板进行了以下增强。</block>
+  <block id="5f925015e75fbb7dfa6778590f6c2651" category="section-title">在精心设计的分析中针对 SAP HANA 工作负载的新建议</block>
+  <block id="b66bbfdd4fd7623cce53abe60540ab2d" category="paragraph">Workload Factory 现在在针对 FSx for ONTAP 文件系统的架构完善的分析中包含以下 SAP HANA 配置：</block>
+  <block id="a9dadee45008213cf46f2ae95986bc53" category="list-text">*针对 SAP HANA 的勒索软件防护*：建议在 SAP HANA 数据和日志卷上禁用 NetApp 采用 AI 技术的自主勒索软件防护 (ARP/AI)，并使用 SnapCenter 防篡改快照对其进行保护。</block>
+  <block id="6ce582d8626348b1afa470ace6bc913e" category="list-text">*单一可用区部署*：建议将 SAP HANA 数据和日志卷放置在单一可用区文件系统上。</block>
+  <block id="ca2a819177ef3610833633b5c443a33b" category="list-text">*适用于 SAP HANA 的专用存储虚拟机*：建议使用专用于 SAP HANA 的存储虚拟机。</block>
+  <block id="192cf1f946aed764b0857ea164462db6" category="list-text">*单独的数据和日志卷的存储虚拟机*：建议从单独的存储虚拟机提供 SAP HANA 数据和日志卷。</block>
+  <block id="6942f5deb33a61e29122849499927a3d" category="list-text">*专用卷*：建议使用单独的 SAP HANA 数据、日志和共享卷。</block>
+  <block id="30e741198e4627f443dcd17c2f527c4d" category="list-text">*卷样式*：推荐为 SAP HANA 数据、日志和共享卷使用 FlexVol 卷。</block>
+  <block id="d875632931b9181d397027c5144052d9" category="list-text">*NFS TCP 最大传输大小*：建议在为 SAP HANA 提供服务的存储 VM 上将 NFS TCP 最大传输大小设置为 262144。</block>
+  <block id="49eae458882854ffbf45ad02f095857f" category="list-text">*子网放置*：建议将运行 SAP HANA 的 EC2 实例部署在与保存 SAP HANA 卷的文件系统相同的子网中。</block>
+  <block id="5487556f3fbe61724ff97f80026ed8e5" category="list-text">*应用程序一致性快照*：建议使用适用于 SAP HANA 的 SnapCenter 插件或 SAP HANA 数据快照来保护 SAP HANA 数据卷。</block>
+  <block id="00a8ca917beb03526b07434f6c0fb254" category="list-text">*冷数据分层*：建议对 SAP HANA 数据、日志和共享卷采用“无”分层策略，以便将活动数据库数据保留在高性能存储上。</block>
+  <block id="ca101be566f8341257f265f448aad86e" category="section-title">针对架构良好的分析中的 Kubernetes 工作负载的新建议</block>
+  <block id="658fe045b0eab317fea6ceeedf1139cf" category="paragraph">Workload Factory 现在在针对 FSx for ONTAP 文件系统的架构完善的分析中包含以下 Kubernetes 配置：</block>
+  <block id="47d669050bd59ccea09fc812a18f329c" category="list-text">*快照到期*：建议删除 Kubernetes 中的 VolumeSnapshot，以便 Kubernetes 和存储保持同步。</block>
+  <block id="2c5a57c478ee9a3897628f46d27e8a50" category="list-text">*非活动 NAS 卷*和*非活动块设备*：建议将数据归档到容量池层或删除 Kubernetes 中的持久卷。</block>
+  <block id="c2723574b7b24efce94ae55a9ff04b0b" category="list-text">*将 Trident 用于 Kubernetes 持久卷*：建议使用 NetApp Trident 配置 Kubernetes 持久卷，以便 Kubernetes 管理整个卷生命周期。</block>
+  <block id="73d86c57454e8b8e4b09057f5ad3e330" category="list-text">*Trident 配置模型*：建议在大规模 Kubernetes 环境中使用 Trident NAS Economy 配置。</block>
+  <block id="6e03059b15eab2e3b00b1152cf9c68c3" category="list-text">*卷数*：建议在达到卷限制之前减少文件系统上的卷数，以便 Kubernetes 可以在达到限制后创建新的持久卷。</block>
+  <block id="6ce18c9c7aa181cdb8b92986f3958778" category="list-text">*卷容量余量*：对于支持 Kubernetes 持久卷的卷，建议扩展持久卷声明或使用 Trident _Autogrow Policy_，而不是调整卷的大小。80% 的阈值保持不变。</block>
+  <block id="694bde8531b34682aa88439be5164604" category="inline-link-macro">详细了解适用于您的 FSx for ONTAP 文件系统的最佳实践建议。</block>
+  <block id="647d1ef885ade2905f5e42571df8543c" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block>=== Google Cloud NetApp Volumes 增强功能</block>
 </blocks>
