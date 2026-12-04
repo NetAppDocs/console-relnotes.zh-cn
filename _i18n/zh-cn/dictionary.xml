@@ -683,7 +683,6 @@
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*支持保护 Azure China North 3 区域中托管的卷*：您现在可以将 ONTAP 卷备份到 Azure China North 3 区域（21Vianet）中的 Azure Blob 存储。此支持适用于 Cloud Volumes ONTAP 和本地 ONTAP 系统。商业 Azure 和 Azure Government 区域保持不变。</block>
   <block id="07c9285469e0d412a015459c6b074028" category="paragraph">这些改进支持创建卷。</block>
   <block id="db06a32f142ac68946cbfe43e40ea5c6" category="section-title">在 Flex Unified 存储池上创建卷</block>
-  <block id="60bd5f76d18d8f119896e7df8d58aaa0" category="paragraph">您可以从 Volumes Explorer 在 Ready Flex Unified ONTAP 存储池中创建卷。这使您无需使用 ONTAP CLI 或 REST API 即可设置存储。</block>
   <block id="bbed5b5f279448ff3707f24b0ddb68ca" category="paragraph">选择文件访问或块访问。如果为存储池启用了大容量卷，则块访问不可用。</block>
   <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">即使在您离开页面后，卷创建仍在继续。如果创建失败，该失败将显示在 Tracker 中。</block>
   <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
@@ -732,7 +731,6 @@
   <block id="30e741198e4627f443dcd17c2f527c4d" category="list-text">*卷样式*：推荐为 SAP HANA 数据、日志和共享卷使用 FlexVol 卷。</block>
   <block id="d875632931b9181d397027c5144052d9" category="list-text">*NFS TCP 最大传输大小*：建议在为 SAP HANA 提供服务的存储 VM 上将 NFS TCP 最大传输大小设置为 262144。</block>
   <block id="49eae458882854ffbf45ad02f095857f" category="list-text">*子网放置*：建议将运行 SAP HANA 的 EC2 实例部署在与保存 SAP HANA 卷的文件系统相同的子网中。</block>
-  <block id="5487556f3fbe61724ff97f80026ed8e5" category="list-text">*应用程序一致性快照*：建议使用适用于 SAP HANA 的 SnapCenter 插件或 SAP HANA 数据快照来保护 SAP HANA 数据卷。</block>
   <block id="00a8ca917beb03526b07434f6c0fb254" category="list-text">*冷数据分层*：建议对 SAP HANA 数据、日志和共享卷采用“无”分层策略，以便将活动数据库数据保留在高性能存储上。</block>
   <block id="ca101be566f8341257f265f448aad86e" category="section-title">针对架构良好的分析中的 Kubernetes 工作负载的新建议</block>
   <block id="658fe045b0eab317fea6ceeedf1139cf" category="paragraph">Workload Factory 现在在针对 FSx for ONTAP 文件系统的架构完善的分析中包含以下 Kubernetes 配置：</block>
@@ -743,5 +741,60 @@
   <block id="6e03059b15eab2e3b00b1152cf9c68c3" category="list-text">*卷数*：建议在达到卷限制之前减少文件系统上的卷数，以便 Kubernetes 可以在达到限制后创建新的持久卷。</block>
   <block id="6ce18c9c7aa181cdb8b92986f3958778" category="list-text">*卷容量余量*：对于支持 Kubernetes 持久卷的卷，建议扩展持久卷声明或使用 Trident _Autogrow Policy_，而不是调整卷的大小。80% 的阈值保持不变。</block>
   <block id="694bde8531b34682aa88439be5164604" category="inline-link-macro">详细了解适用于您的 FSx for ONTAP 文件系统的最佳实践建议。</block>
-  <block id="647d1ef885ade2905f5e42571df8543c" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block>=== Google Cloud NetApp Volumes 增强功能</block>
+  <block id="8b61aefca4adb19728c3941192fc8751" category="list-text">*应用程序一致性快照*：建议使用适用于 SAP HANA 的 SnapCenter 插件或 SAP HANA 数据快照保护 SAP HANA 数据卷。</block>
+  <block id="e98a8e79880e76af427cb5e2c419d610" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block></block>
+  <block id="c0958d8c2ff7443c8127be9e654b5f79" category="paragraph">您可以从 Volumes Explorer 在 Ready Flex Unified ONTAP 存储池中创建卷，以便在不使用 ONTAP CLI 或 REST API 的情况下设置存储。</block>
+  <block id="2f41aecc905e88918d51891cf66c73ca" category="paragraph">OCI NetApp 存储服务提供以下增强功能。</block>
+  <block id="c6878699c99ea623e1ac0c9f1cccccb1" category="section-title">为 OCI NSS 存储池创建存储虚拟机</block>
+  <block id="b5a2ba70fec927d41da504c1a1b94fa2" category="paragraph">现在，您可以从 Workload Factory 中的资源页面为 OCI NSS 存储池创建存储 VM。输入名称、<block ref="6173aa5206484b5224450952747c7148" prefix=" " category="inline-code"></block> 用户的密码和根卷安全样式，并可选择添加标记。如果 Workload Factory 为存储池创建了只读 ONTAP 用户，则还会为新存储 VM 创建只读用户。此任务需要具有 _创建和删除_ 权限策略的凭据。</block>
+  <block id="a3d1ff8e9999762318268d1b4ba0b429" category="inline-link-macro">了解如何创建存储虚拟机</block>
+  <block id="0f23cadd4af19069d7687918f3e21ad0" category="paragraph"><block ref="0f23cadd4af19069d7687918f3e21ad0" category="inline-link-macro-rx"></block></block>
+  <block id="d1b7b3559a87769b452b33f8081d1d48" category="section-title">管理 OCI NSS 存储池标签</block>
+  <block id="1a0b3a7cd5fe5690d41ef9ddb3e30f0d" category="paragraph">现在，您可以从清单中为 OCI NSS 存储池添加、编辑和删除标记，以帮助您对资源进行分类。此任务需要具有 _操作和补救_ 权限策略的凭据。</block>
+  <block id="32ecc51ddff1386f0ac6df8abf13a7a2" category="inline-link-macro">了解如何管理存储池标记</block>
+  <block id="2fd756cf1a07d476bf8ac3382d53f473" category="paragraph"><block ref="2fd756cf1a07d476bf8ac3382d53f473" category="inline-link-macro-rx"></block></block>
+  <block id="285aa347cdfcfef9fbe6a32ea31dc8a0" category="section-title">调整 OCI NSS 存储池的 SSD 容量</block>
+  <block id="3229385b5b16476d500d55bb3f1faa29" category="paragraph">现在，当使用量超过阈值时，您可以手动增加 OCI NSS 存储池的 SSD 存储容量，或者在不再需要该容量时将其减少以节省资金。此任务需要具有 _操作和补救_ 权限策略的凭据。</block>
+  <block id="dcbb4ab71981bd3d5731bf28b78aef20" category="inline-link-macro">了解如何调整存储池容量</block>
+  <block id="8f109fb033a4cee81f43fd01b0632aad" category="paragraph"><block ref="8f109fb033a4cee81f43fd01b0632aad" category="inline-link-macro-rx"></block></block>
+  <block id="6e8ef2300071dcb26790eb7a0a5b34e0" category="section-title">OCI NSS 存储池的自动 inode 管理</block>
+  <block id="e4749fd037f25272125ed70aa49f986f" category="paragraph">您现在可以让 Workload Factory 自动管理其卷的 inode，因此无需手动监控它们。Workload Factory 每 30 分钟扫描一次存储池。自动 inode 管理将根据您设置的警告阈值、阈值增加和增量增加，将每个卷的 inode（文件）数增加到允许的限制。</block>
+  <block id="2237c48bb016f9ba75d5770e91ec6c4e" category="paragraph">该功能需要具有 _Operations and remediation_ 权限策略的链接和凭据。</block>
+  <block id="93c331f8f93d3d1cbb29d68c56226852" category="inline-link-macro">了解如何启用自动 inode 管理</block>
+  <block id="d98bd023d542c45e8f32da54e35be53c" category="paragraph"><block ref="d98bd023d542c45e8f32da54e35be53c" category="inline-link-macro-rx"></block></block>
+  <block id="120337e726f740d154cd27ef461cb86d" category="section-title">创建、查看和删除 OCI NSS 卷</block>
+  <block id="6afe7dde9c88adcd029c2beb46f9c463" category="paragraph">您现在可以从 Workload Factory 中的卷资源管理器创建、查看和删除 OCI NSS 卷。创建卷时，您可以选择存储 VM、卷样式、大小和文件访问（NFS、SMB/CIFS 或两者）或块访问（iSCSI），并设置存储效率、Snapshot 策略和分层策略。您可以打开卷以查看其详细信息，并复制 mount 命令以将卷挂载到 NFS 客户端或作为 SMB/CIFS 共享。创建和删除卷需要具有 _创建和删除_ 权限策略的凭据。</block>
+  <block id="2410d1e640833913d69daa0a0e025ad7" category="list-text"><block ref="2410d1e640833913d69daa0a0e025ad7" category="inline-link-macro-rx"></block></block>
+  <block id="22cf60459a25b93d83f8e9ca57499ffc" category="inline-link-macro">了解如何查看卷详细信息</block>
+  <block id="7908f6576296fcdc3ac165a5fc859d14" category="list-text"><block ref="7908f6576296fcdc3ac165a5fc859d14" category="inline-link-macro-rx"></block></block>
+  <block id="bbec4dae27fca5786f50f21f6c409b7a" category="inline-link-macro">了解如何查看 mount 命令</block>
+  <block id="03b8c27ae1c1f7a3c7760578ce6a60ac" category="list-text"><block ref="03b8c27ae1c1f7a3c7760578ce6a60ac" category="inline-link-macro-rx"></block></block>
+  <block id="6e213fdd4846d93f0ba2020096fd3c24" category="inline-link-macro">了解如何删除卷</block>
+  <block id="23255ff634a179e563e36f3d295a9cf7" category="list-text"><block ref="23255ff634a179e563e36f3d295a9cf7" category="inline-link-macro-rx"></block></block>
+  <block id="62057409a56a93a8da19607fa9b0cf4f" category="section-title">管理 OCI NSS 卷设置和容量</block>
+  <block id="96e2eb3b4b5377a35140d78085fd028a" category="paragraph">现在，您可以从卷资源管理器管理 OCI NSS 卷的以下设置。这些任务需要具有 _Operations and remediation_ 权限策略的凭据。</block>
+  <block id="649bc9c2448b0145f24bea18e07b21c3" category="list-text">*卷设置*：更改工作负载，管理装载点（连接路径），编辑卷标记，以及打开或关闭存储效率。</block>
+  <block id="064046da22d41d026cd61ea7126bff46" category="list-text">*卷容量*：增加或减少卷的调配大小，或开启卷自动增长以自动将卷扩展到最大大小。</block>
+  <block id="15c18e8871672785a51c88ae1cc6fc16" category="list-text">*Snapshot 策略*：为卷分配 Snapshot 策略，或将其删除。</block>
+  <block id="1c6028061af46e1a07d3ded2af94863d" category="list-text">*分层策略*：更改在 SSD 存储层和容量池存储层之间移动数据的分层策略。</block>
+  <block id="a15ef3ce56336128da8fce551d8ecef4" category="list-text">*NFS 导出策略*：控制哪些 NFS 客户端可以访问卷以及它们具有什么访问权限。</block>
+  <block id="d44f340d404def9855371ff243666f02" category="list-text">*SMB/CIFS 共享*：创建、更改和删除 SMB/CIFS 共享，并控制哪些用户和组可以访问它们。</block>
+  <block id="92f02644d31dcb70ce905a4dbd378efc" category="inline-link-macro">了解如何管理卷设置</block>
+  <block id="a8592fef93750877de2e7fc1df2d9d83" category="list-text"><block ref="a8592fef93750877de2e7fc1df2d9d83" category="inline-link-macro-rx"></block></block>
+  <block id="c8dacaf7612ebe66f2013beb0d6735d3" category="inline-link-macro">了解如何管理卷容量</block>
+  <block id="4f768ef5e32d4a5e4788091b98223055" category="list-text"><block ref="4f768ef5e32d4a5e4788091b98223055" category="inline-link-macro-rx"></block></block>
+  <block id="74bd818fbc8d5f935db12a1c36f5e61c" category="inline-link-macro">了解如何分配 Snapshot 策略</block>
+  <block id="0b4bb4844dcdbd406be738a55055896f" category="list-text"><block ref="0b4bb4844dcdbd406be738a55055896f" category="inline-link-macro-rx"></block></block>
+  <block id="44acc1a19460b0e70179f202d9269aa6" category="inline-link-macro">了解如何更改分级策略</block>
+  <block id="09b7565b01b557e6ef486e7ab96736fd" category="list-text"><block ref="09b7565b01b557e6ef486e7ab96736fd" category="inline-link-macro-rx"></block></block>
+  <block id="d501c6ebc0a9765e7745cd8ba0eee847" category="inline-link-macro">了解如何管理 NFS 导出策略</block>
+  <block id="38d5dfe89072da5869a7f561531f8864" category="list-text"><block ref="38d5dfe89072da5869a7f561531f8864" category="inline-link-macro-rx"></block></block>
+  <block id="790c1f71a8933589923f22518d11b7cb" category="inline-link-macro">了解如何管理 SMB/CIFS 共享</block>
+  <block id="cfb4781a3f5af73da7344fbbb40a431e" category="list-text"><block ref="cfb4781a3f5af73da7344fbbb40a431e" category="inline-link-macro-rx"></block></block>
+  <block id="595240e9f1d5741613bd8960c3c06ef8" category="section-title">克隆 OCI NSS 卷和拆分克隆</block>
+  <block id="0537da1ebe0bdd6ef2203a0072f6e2b6" category="paragraph">现在，您可以克隆 OCI NSS 卷以生成用于测试的读/写副本，而无需授予用户对生产数据的访问权限。如果希望克隆成为独立卷，请将其从父卷中拆分出来。克隆需要具有 _Creation and deletion_ 权限策略的凭据。</block>
+  <block id="ceafd7c746c5edef48abb63a391ea415" category="inline-link-macro">了解如何克隆卷</block>
+  <block id="e1b48e47a9741388411ed03cd0041632" category="list-text"><block ref="e1b48e47a9741388411ed03cd0041632" category="inline-link-macro-rx"></block></block>
+  <block id="4deb08b3cffe4ebe61f4cccf5139b7ec" category="inline-link-macro">了解如何拆分克隆的卷</block>
+  <block id="fe68782113f57e26a59d5ca60296ec69" category="list-text"><block ref="fe68782113f57e26a59d5ca60296ec69" category="inline-link-macro-rx"></block></block>
 </blocks>
