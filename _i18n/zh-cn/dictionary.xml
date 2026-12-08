@@ -709,7 +709,6 @@
   <block id="5ee6a785963193c89bfa43f16cf1e165" category="paragraph">有关 NetApp Console 本地部署的详细信息，请参阅<block ref="e835725378f44b4c4e32afb093ffbc5e" category="inline-link-rx"></block>。</block>
   <block id="7d044ca02faad5d4a4e7a3b6689c21d9" category="section-title">Kubernetes 工作负载增强</block>
   <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">在本版本中，NetApp Backup and Recovery 为 Kubernetes 工作负载引入了以下增强功能：</block>
-  <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*对 air-gapped 资源的 GA 支持*：如果在 NetApp Console 本地部署中运行 NetApp Backup and Recovery，则可以发现、保护和恢复 air-gapped Kubernetes 资源。此功能不再处于预览状态，现已在此版本中正式可用。</block>
   <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">2026 年 12 月 01 日</block>
   <block id="eee7a138fe486c746b8a9421d0174abe" category="doc">NetApp Console 本地支持</block>
   <block id="adf610fb78d8199f9d7378a45430b055" category="paragraph">NetApp Disaster Recovery 现在受 NetApp Console local 支持。NetApp Console local 运行在您自己的基础架构中，因此您的团队可以控制部署、连接和日常操作。</block>
@@ -791,4 +790,5 @@
   <block id="b6567779c58d90201dc4a27329076160" category="paragraph">现在，您可以通过分配快照策略或在 Workload Factory 中克隆卷来保护 OCI NSS 卷。</block>
   <block id="5ac0b1132a792ee94b033cc2f5c98668" category="list-text">*卷克隆*：克隆卷以制作其读/写副本进行测试，而无需向用户提供对生产数据的访问权限。</block>
   <block id="4bc34b7a81efe4e4b845c865648ac72a" category="list-text">*克隆拆分*：当您希望克隆成为独立卷时，从其父卷拆分克隆的卷。</block>
+  <block id="b2657a761f8e49e76ff5e50e521838dc" category="list-text">*对 air-gapped 资源的 GA 支持*：如果您在 NetApp Console 本地部署中运行 NetApp Backup and Recovery，则可以发现、保护和恢复 air-gapped Kubernetes 资源。此功能不再处于预览状态，现已正式可用于此版本。</block>
 </blocks>
