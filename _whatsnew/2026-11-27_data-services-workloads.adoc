@@ -118,4 +118,5 @@ OCI NetApp 存储服务提供以下增强功能。
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html["Snapshot 策略"]：将快照策略分配给卷，或将其删除。
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/clone-volume.html["卷克隆"]：克隆卷以生成用于测试的读/写副本，而无需授予用户对生产数据的访问权限。
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/split-cloned-volume.html["克隆拆分"]：当您希望克隆成为独立的卷时，从其父卷拆分克隆的卷。
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/ransomware-protection.html["勒索软件防护"]：启用 NetApp Autonomous Ransomware Protection with AI（ARP/AI），以检测异常卷活动、验证可疑攻击并从快照恢复数据。
 
