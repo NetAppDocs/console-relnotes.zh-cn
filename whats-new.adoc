@@ -172,7 +172,7 @@ link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configura
 
 ==== Google Cloud NetApp Volumes 增强功能
 
-这些改进支持创建卷。
+Workload Factory 现在包含以下增强功能，以支持创建卷。
 
 
 
